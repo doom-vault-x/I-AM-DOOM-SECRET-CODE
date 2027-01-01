@@ -1,6 +1,6 @@
 -- ============================================================================
 -- DOOM SIGNATURE HUB - 100 QoL EDITION (COMPLETE FIXED SCRIPT)
--- Repo: doom-vault-x/I-AM-DOOM-SECRET-CODE  |  Folder: doom hub/
+-- Repo: doom-vault-x/I-AM-DOOM-SECRET-CODE  |  Folder: Doom camera/
 -- ============================================================================
 
 local Players = game:GetService("Players")
@@ -18,7 +18,7 @@ local Camera = Workspace.CurrentCamera
 
 local VERSION = "DOOM-HUB-100QOL-v1.1"
 local REPO_BASE = "https://raw.githubusercontent.com/doom-vault-x/I-AM-DOOM-SECRET-CODE/main/"
-local BG_FOLDER = "doom hub/"
+local BG_FOLDER = "Doom camera/"
 local PLAY_INTRO = true
 local INTRO_DURATION_TARGET = 180
 local CONFIG_FILE = "doom_100qol_cfg_" .. tostring(game.GameId) .. ".json"
@@ -44,7 +44,7 @@ local BG_PRESETS = {
 	{ Name = "Noir Sketch",    File = "8fd0a52da4d9ecaa90dc8cd3c6fe7c44.jpg", Accent = Color3.fromRGB(220, 235, 255) },
 	{ Name = "Hell Answers",   File = "968da9af60717a3ca99d84ad8375dd2d.jpg", Accent = Color3.fromRGB(210, 215, 225) },
 	{ Name = "Shadow Walk",    File = "ab89d807b0be3966998bc93f3dcd7cd7.jpg", Accent = Color3.fromRGB(175, 185, 210) },
-	{ Name = "Squad Meme",     File = "images (10)_2.jpeg",                   Accent = Color3.fromRGB(255, 140, 75) },
+	{ Name = "Squad Meme",     File = "1a7083ffca1c57a3c5b30c1e00dc535a.jpg", Accent = Color3.fromRGB(255, 140, 75) },
 }
 
 local THEMES = {
